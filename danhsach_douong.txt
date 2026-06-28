@@ -1,0 +1,1 @@
+drink001,pepsi,chai,mỹ,10000,70

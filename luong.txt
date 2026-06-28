@@ -1,0 +1,3 @@
+drink001,pepsi,lon,mỹ,10000,50
+drink002,coca cola,ca,mỹ,15000,20
+drink003,coca cola,ca,mỹ,12000,20
